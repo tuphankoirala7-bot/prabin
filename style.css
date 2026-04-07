@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f6f9;
+}
+
+/* NAV */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #000;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    background: linear-gradient(135deg, #5f5fff, #a64bf4);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    margin: 20px 0;
+}
+
+.hero img {
+    width: 420px;
+    border-radius: 15px;
+}
+
+/* BUTTONS */
+.primary {
+    background: #ff4d4d;
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    margin-right: 10px;
+}
+
+.secondary {
+    background: transparent;
+    border: 2px solid white;
+    padding: 12px 20px;
+    color: white;
+}
+
+/* TRUST */
+.trust {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    padding: 80px 60px;
+    gap: 50px;
+}
+
+.about img {
+    width: 400px;
+    border-radius: 15px;
+}
+
+.tags span {
+    background: #000;
+    color: white;
+    padding: 6px 12px;
+    margin-right: 10px;
+}
+
+/* PS */
+.ps {
+    display: flex;
+    gap: 20px;
+    padding: 60px;
+}
+
+.card {
+    flex: 1;
+    padding: 30px;
+    border-radius: 12px;
+    color: white;
+}
+
+.red {
+    background: linear-gradient(135deg, #ff4d4d, #ff0000);
+}
+
+.dark {
+    background: #222;
+}
+
+/* SHOWCASE */
+.showcase {
+    padding: 60px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* FEATURES */
+.features {
+    padding: 60px;
+    text-align: center;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* PROCESS */
+.process {
+    padding: 60px;
+    text-align: center;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+    padding: 60px;
+    background: #000;
+    color: white;
+    text-align: center;
+}
+
+/* CTA */
+.cta {
+    padding: 60px;
+    text-align: center;
+}
+
+.cta button {
+    padding: 12px 25px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
